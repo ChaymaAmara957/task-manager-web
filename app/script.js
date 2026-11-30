@@ -43,6 +43,7 @@ function render() {
     });
 
     emptyMessage.style.display = tasks.length === 0 ? "block" : "none";
+    updateCounter();
 }
 
 form.addEventListener("submit", function (event) {

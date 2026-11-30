@@ -73,6 +73,11 @@ li.done span {
     background: #e74c3c;
 }
 
+#counter {
+    color: #555;
+    font-size: 14px;
+}
+
 #empty-message {
     text-align: center;
     color: #888;

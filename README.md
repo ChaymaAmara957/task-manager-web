@@ -25,7 +25,7 @@ sh tests/smoke_test.sh http://localhost:8081
 
 ## Pipelines Jenkins
 
-- `TaskManagerWeb-1-PR` : Build et Smoke sur Pull Request vers `dev`
+- `TaskManagerWeb-1-PR` : Build et Smoke sur Pull Request vers
 - `TaskManagerWeb-2-Dev` : Build complet sur push dans `dev`
 - `TaskManagerWeb-3-Release` : Build versionné sur tag `vX.Y.Z` (Nginx 1.27 et 1.28 en parallèle)
 
